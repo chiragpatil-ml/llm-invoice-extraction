@@ -1,0 +1,31 @@
+From: accounts@cloudnest.example.com
+Subject: Fwd: [CloudNest] Invoice CN-2026-1104 is ready
+
+---------- Forwarded message ----------
+Hi Harbor finance,
+
+your invoice for November is below. Amounts are in EURO (EUR / €).
+For your US office: the total is approx. USD 1,090 at today's rate
+(for information only, please pay in EUR).
+
+Invoice: CN-2026-1104
+Issued: 01.11.2026      Pay by: 15.11.2026
+CloudNest Software B.V., Keizersgracht 88, 1015 CT Amsterdam
+VAT no. NL000011040B01
+
+Items
+* Seat licence "Team Pro" {annual, 5 seats} ....... 5 x 120,00 € = 600,00 €
+* Add-on "Audit log" {retention: 365d} ............ 1 x 180,00 € = 180,00 €
+* Onboarding call (2h) ............................. 2 x  95,00 € = 190,00 €
+* Credit note for October outage ......................... -60,00 €
+
+Net: 910,00 EUR
+VAT 21%: 191,10 EUR
+Total: 1.101,10 EUR
+
+-- automated webhook payload (for your ERP team) --
+{"event": "invoice.created", "id": "CN-2026-1104",
+ "amount_cents": 110110, "currency": "eur", "status": "open"}
+
+Kind regards,
+CloudNest Billing Bot

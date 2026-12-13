@@ -1,0 +1,55 @@
+OFFICEHUB SUPPLIES LTD
+Unit 9, Riverside Trade Park, Bristol BS2 0QW
+VAT Reg No. GB 000 1234 56
+
+INVOICE  OH-55190                 Invoice date: 20 Nov 2026
+Customer: Harbor Analytics UK Ltd   Due date: 20 Dec 2026
+Account: HARB-UK-07                 Currency: GBP (£)
+
+  #  Description                        Qty  Unit price      Amount
+  1  Laptop sleeve 14" grey               6     £18.90     £113.40
+  2  Wireless mouse M220                 12     £14.25     £171.00
+  3  Keyboard UK layout K380             10     £32.50     £325.00
+  4  USB-C charger 65W                    8     £27.99     £223.92
+  5  HDMI cable 2m                       15      £6.40      £96.00
+  6  Monitor arm single                   4     £54.00     £216.00
+  7  Webcam 1080p                         5     £41.75     £208.75
+  8  Headset with mic                     7     £38.20     £267.40
+  9  Desk lamp LED                        6     £22.10     £132.60
+ 10  Cable ties (pack of 100)            10      £3.15      £31.50
+ 11  Whiteboard markers (box)             9      £7.80      £70.20
+ 12  A4 paper 80gsm (box)                20     £19.60     £392.00
+ 13  Stapler heavy duty                   3     £16.45      £49.35
+ 14  Staples 26/6 (box)                  12      £1.95      £23.40
+ 15  Sticky notes 76x76 (12 pack)         8      £8.30      £66.40
+ 16  Ballpoint pens blue (50)             4     £11.90      £47.60
+ 17  Filing cabinet 3 drawer              2    £149.00     £298.00
+ 18  Office chair mat                     5     £36.60     £183.00
+ 19  Paper shredder P-4                   1    £189.00     £189.00
+ 20  Shredder oil                         3      £6.75      £20.25
+ 21  Laminator A3                         1     £64.90      £64.90
+ 22  Laminating pouches A4 (100)          4      £9.95      £39.80
+ 23  Desk organiser                       6     £12.40      £74.40
+ 24  Coffee mugs "Harbor" logo           24      £4.85     £116.40
+ 25  First aid kit                        2     £27.50      £55.00
+ 26  Fire blanket                         2     £14.99      £29.98
+ 27  Extension lead 6-way                 8     £12.80     £102.40
+ 28  Power strip with USB                 6     £19.45     £116.70
+ 29  Bin with lid 30L                     5     £21.30     £106.50
+ 30  Recycling bags (roll)               10      £4.10      £41.00
+ 31  Hand sanitiser 500ml                12      £3.95      £47.40
+ 32  Tissues (box)                       20      £1.60      £32.00
+ 33  Kitchen roll (6 pack)                6      £5.45      £32.70
+ 34  Dish soap 1L                         4      £2.80      £11.20
+ 35  Water filter cartridge               6      £9.70      £58.20
+ 36  Tea bags (240)                       5      £6.99      £34.95
+ 37  Instant coffee 500g                  4     £11.20      £44.80
+ 38  Sugar sticks (1000)                  1     £12.50      £12.50
+ 39  Delivery and installation            1     £95.00      £95.00
+ 40  Returning customer discount          1    £-75.00     £-75.00
+
+                                        Subtotal       £4,165.60
+                                        VAT 20%        £833.12
+                                        TOTAL DUE      £4,998.72
+
+Notes: delivery to 2nd floor; please quote OH-55190 on payment.

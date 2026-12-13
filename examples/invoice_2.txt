@@ -1,0 +1,24 @@
+From: billing@brightline-studio.example.com
+Subject: Re: Workshop + logo, our invoice BL-7731
+
+Hallo Harbor team,
+
+thanks again for the great two days! As promised, here is our invoice.
+Invoice number BL-7731, issued on the third of November 2026. Please pay
+within 30 days, so by 3 December 2026 at the latest.
+
+Brightline Studio GmbH, Torstrasse 12, 10119 Berlin
+USt-IdNr. DE000077310
+
+What we did:
+ - Brand workshop, 2 days @ 1.450,00 EUR per day ...... 2.900,00 EUR
+ - Logo redesign (flat fee) ............................ 1.200,00 EUR
+ - Returning client discount ...........................  -410,00 EUR
+
+Net amount: 3.690,00 EUR
+plus VAT 19 %: 701,10 EUR
+Total amount: 4.391,10 EUR
+
+Bank: IBAN DE00 0000 0000 0000 0000 00 (example)
+Viele Gruesse,
+Lena from Brightline

@@ -1,0 +1,12 @@
+{
+  "document_type": "not_invoice",
+  "invoice_number": null,
+  "issue_date": null,
+  "due_date": null,
+  "currency": null,
+  "vendor": null,
+  "line_items": [],
+  "subtotal": null,
+  "taxes": [],
+  "total": null
+}

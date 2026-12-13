@@ -1,0 +1,41 @@
+{
+  "document_type": "invoice",
+  "invoice_number": "BL-7731",
+  "issue_date": "2026-11-03",
+  "due_date": "2026-12-03",
+  "currency": "EUR",
+  "vendor": {
+    "name": "Brightline Studio GmbH",
+    "address": "Torstrasse 12, 10119 Berlin",
+    "tax_id": "DE000077310"
+  },
+  "line_items": [
+    {
+      "description": "Brand workshop, 2 days",
+      "quantity": 2,
+      "unit_price": 1450.0,
+      "amount": 2900.0
+    },
+    {
+      "description": "Logo redesign (flat fee)",
+      "quantity": 1,
+      "unit_price": 1200.0,
+      "amount": 1200.0
+    },
+    {
+      "description": "Returning client discount",
+      "quantity": 1,
+      "unit_price": -410.0,
+      "amount": -410.0
+    }
+  ],
+  "subtotal": 3690.0,
+  "taxes": [
+    {
+      "name": "VAT",
+      "rate_percent": 19,
+      "amount": 701.1
+    }
+  ],
+  "total": 4391.1
+}

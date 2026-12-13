@@ -1,0 +1,29 @@
+{
+  "document_type": "invoice",
+  "invoice_number": "PF-20931",
+  "issue_date": "2026-11-05",
+  "due_date": "2026-11-30",
+  "currency": "USD",
+  "vendor": {
+    "name": "PixelForge Hosting Inc.",
+    "address": "77 Cedar Avenue, Austin, TX 78701",
+    "tax_id": null
+  },
+  "line_items": [
+    {
+      "description": "Cloud hosting, November",
+      "quantity": 1,
+      "unit_price": 700.0,
+      "amount": 700.0
+    },
+    {
+      "description": "Support hours",
+      "quantity": 6,
+      "unit_price": 80.0,
+      "amount": 480.0
+    }
+  ],
+  "subtotal": 1180.0,
+  "taxes": [],
+  "total": 1280.0
+}

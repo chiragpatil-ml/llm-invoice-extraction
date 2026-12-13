@@ -1,0 +1,41 @@
+{
+  "document_type": "invoice",
+  "invoice_number": "INV-2026-0412",
+  "issue_date": "2026-11-02",
+  "due_date": "2026-12-02",
+  "currency": "USD",
+  "vendor": {
+    "name": "Northwind Office Supply LLC",
+    "address": "4200 Market Street, Suite 310, San Francisco, CA 94103",
+    "tax_id": "94-0000412"
+  },
+  "line_items": [
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 4,
+      "unit_price": 289.0,
+      "amount": 1156.0
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 2,
+      "unit_price": 412.5,
+      "amount": 825.0
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 5,
+      "unit_price": 129.99,
+      "amount": 649.95
+    }
+  ],
+  "subtotal": 2630.95,
+  "taxes": [
+    {
+      "name": "Sales tax",
+      "rate_percent": 8.625,
+      "amount": 226.92
+    }
+  ],
+  "total": 2857.87
+}

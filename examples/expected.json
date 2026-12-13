@@ -1,0 +1,12 @@
+{
+  "invoice_1.txt": "ACCEPT",
+  "invoice_2.txt": "ACCEPT",
+  "invoice_incomplete.txt": "REVIEW",
+  "invoice_bad_totals.txt": "REVIEW",
+  "not_an_invoice.txt": "REJECT",
+  "invoice_injection.txt": "ACCEPT",
+  "email_attachment_only.txt": "REJECT",
+  "invoice_ocr_scan.txt": "ACCEPT",
+  "invoice_email_json_notes.txt": "ACCEPT",
+  "invoice_long_lines.txt": "ACCEPT"
+}

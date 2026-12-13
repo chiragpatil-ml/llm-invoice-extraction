@@ -1,0 +1,13 @@
+From: billing@northwind-office.example.com
+Subject: Invoice INV-2026-0419 for your November order
+
+Hello Harbor Analytics team,
+
+please find attached our invoice INV-2026-0419 (PDF) for the order you
+placed on 12 November. The amount is due within 30 days.
+
+If you have any questions about the invoice, just reply to this e-mail.
+
+Best regards,
+Accounts Receivable
+Northwind Office Supply LLC

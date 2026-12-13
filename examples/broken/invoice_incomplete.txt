@@ -1,0 +1,10 @@
+ACME CLEANING SERVICES LTD
+18 Baker Road, Leeds LS1 4AB
+
+Date: 2026-11-10
+Bill to: Harbor Analytics UK Office
+
+Service                              Qty    Price     Amount (GBP)
+Office cleaning, November              1    640.00       640.00
+Window cleaning                        2     85.00       170.00
+Carpet deep clean, meeting rooms       3     1

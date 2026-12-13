@@ -1,0 +1,15 @@
+{
+  "invoice_no": "BL-7731",
+  "issue_date": "third of November 2026",
+  "currency": "EUR",
+  "vendor": "Brightline Studio GmbH",
+  "line_items": [
+    {
+      "description": "Brand workshop",
+      "qty": 2,
+      "unit_price": "1.450,00",
+      "amount": "2.900,00"
+    }
+  ],
+  "total": "4.391,10"
+}
